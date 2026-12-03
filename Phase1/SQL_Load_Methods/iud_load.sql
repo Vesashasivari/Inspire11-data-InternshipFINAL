@@ -1,4 +1,6 @@
-CREATE OR REPLACE PROCEDURE staging.sp_iud_load()
+-- Procedure: staging.sp_iud_load
+-- Purpose: Synchronizes staging.products using explicit INSERT, UPDATE, and DELETE logic
+-- Auditing: Logs execution status and errors to the audit schemaCREATE OR REPLACE PROCEDURE staging.sp_iud_load()
 LANGUAGE plpgsql
 AS $$
 BEGIN
