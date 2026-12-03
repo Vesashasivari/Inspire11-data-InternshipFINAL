@@ -1,4 +1,6 @@
-CREATE OR REPLACE PROCEDURE staging.sp_append_load()
+-- Procedure: staging.sp_append_load
+-- Purpose: Appends new records from landing.products into staging.products
+-- Auditing: Logs execution status and errors to the audit schemaCREATE OR REPLACE PROCEDURE staging.sp_append_load()
 LANGUAGE plpgsql
 AS $$
 BEGIN
