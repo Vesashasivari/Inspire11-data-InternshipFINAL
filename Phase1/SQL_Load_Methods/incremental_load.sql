@@ -1,4 +1,6 @@
-CREATE OR REPLACE PROCEDURE staging.sp_incremental_load()
+-- Procedure: staging.sp_incremental_load
+-- Purpose: Loads only new or modified records since the last watermark in the config table
+-- Auditing: Updates watermark metadata and logs errors to the audit schemaCREATE OR REPLACE PROCEDURE staging.sp_incremental_load()
 LANGUAGE plpgsql
 AS $$
 DECLARE
