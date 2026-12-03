@@ -1,4 +1,6 @@
-CREATE OR REPLACE PROCEDURE staging.sp_upsert_load()
+-- Procedure: staging.sp_upsert_load
+-- Purpose: Performs an upsert from landing.products to staging.products using JOIN logic
+-- Auditing: Logs any execution errors to audit.error_logCREATE OR REPLACE PROCEDURE staging.sp_upsert_load()
 LANGUAGE plpgsql
 AS $$
 BEGIN
